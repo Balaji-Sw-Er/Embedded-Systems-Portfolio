@@ -29,6 +29,26 @@ Projects will be added here as they are completed.
 - Microcontroller Interfacing
 - Firmware Development
 
+Projects will be added here as they are completed.
+
+
+## Projects
+
+### 1. C Address Book Management System
+
+A contact management application developed using C.
+
+**Features:**
+- Add, search, edit and delete contacts.
+- Sort contact details.
+- File handling for data storage.
+- Input validation.
+- Modular programming.
+
+**Technologies:** C, GCC, Linux, Makefile.
+
+**Source Code:** [View C Address Book](https://github.com/Balaji-Sw-Er/C-Address-Book)
+
 🎯 Career Interest
 
 Aspiring Embedded Systems Engineer interested in firmware development, hardware-software integration, and reliable embedded products.
