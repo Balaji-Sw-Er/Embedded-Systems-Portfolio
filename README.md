@@ -49,6 +49,25 @@ A contact management application developed using C.
 
 **Source Code:** [View C Address Book](https://github.com/Balaji-Sw-Er/C-Address-Book)
 
+### 2. Image Steganography Using C
+
+A command-line application developed using C to hide and retrieve secret information within BMP images using the Least Significant Bit (LSB) technique.
+
+**Key Features:**
+- LSB-based encoding and decoding
+- BMP image processing
+- Image capacity validation
+- Magic string verification
+- Automatic secret file reconstruction
+- Data integrity verification
+- Makefile-based build automation
+
+**Technical Skills:** C Programming, Bitwise Operations, Pointers, Structures, Binary File Handling, Linux and Debugging.
+
+**Source Code:** [View Project Repository](https://github.com/Balaji-Sw-Er/Image-Steganography-in-C)
+
+---
+
 🎯 Career Interest
 
 Aspiring Embedded Systems Engineer interested in firmware development, hardware-software integration, and reliable embedded products.
